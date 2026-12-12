@@ -1,35 +1,35 @@
 [Digest archive](archive/) · [Project README](https://github.com/OmElMon/Repo-Radar)
 
-# Repo Radar · 2026-12-11
+# Repo Radar · 2026-12-12
 
 ## Discover
 
-### [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
+### [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
 
-The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 
-- **Why it surfaced** — matches python, created within 30 days, +2,552 stars since 2026-12-10.
-- **Community** — 3,095 stars · 707 forks.
+- **Why it surfaced** — matches python, created within 30 days, +2,877 stars since 2026-12-11.
+- **Community** — 5,271 stars · 522 forks.
 - **Language and license** — Python · MIT.
-- **Activity** — created 2026-12-09 · last push 2026-12-10.
-- **Explore** — [README](https://github.com/51bodila/quant-trading-math#readme) · [Releases](https://github.com/51bodila/quant-trading-math/releases) · [Contribution opportunities](https://github.com/51bodila/quant-trading-math/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+- **Activity** — created 2026-12-10 · last push 2026-12-10.
+- **Explore** — [README](https://github.com/51bodila/all-uncensored-ai#readme) · [Releases](https://github.com/51bodila/all-uncensored-ai/releases) · [Contribution opportunities](https://github.com/51bodila/all-uncensored-ai/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [morluto/rea](https://github.com/morluto/rea)
 
 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 
-- **Why it surfaced** — matches python, +1,066 stars since 2026-12-10.
-- **Community** — 496,010 stars · 119,343 forks.
+- **Why it surfaced** — matches python, +860 stars since 2026-12-11.
+- **Community** — 496,870 stars · 119,499 forks.
 - **Language and license** — TypeScript · MIT.
-- **Activity** — created 2026-04-14 · last push 2026-12-11.
+- **Activity** — created 2026-04-14 · last push 2026-12-12.
 - **Explore** — [README](https://github.com/morluto/rea#readme) · [Releases](https://github.com/morluto/rea/releases) · [Contribution opportunities](https://github.com/morluto/rea/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
 
 Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C\#, Kotlin, PowerShell and Swift.
 
-- **Why it surfaced** — matches python, created within 30 days, +278 stars since 2026-12-10.
-- **Community** — 16,010 stars · 1,365 forks.
+- **Why it surfaced** — matches python, created within 30 days, +215 stars since 2026-12-11.
+- **Community** — 16,225 stars · 1,381 forks.
 - **Language and license** — Rust · MIT.
 - **Activity** — created 2026-11-16 · last push 2026-12-11.
 - **Explore** — [README](https://github.com/erkamyaman/rust-anything#readme) · [Releases](https://github.com/erkamyaman/rust-anything/releases) · [Contribution opportunities](https://github.com/erkamyaman/rust-anything/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
@@ -38,71 +38,65 @@ Rewrite your app in Rust, piece by piece, checked against the original at every 
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
-- **Why it surfaced** — matches developer-tools, +634 stars since 2026-12-10.
-- **Community** — 321,006 stars · 47,020 forks.
+- **Why it surfaced** — matches developer-tools, +462 stars since 2026-12-11.
+- **Community** — 321,468 stars · 47,041 forks.
 - **Language and license** — JavaScript · MIT.
 - **Activity** — created 2026-01-18 · last push 2026-12-10.
 - **Explore** — [README](https://github.com/affaan-m/ECC#readme) · [Releases](https://github.com/affaan-m/ECC/releases) · [Contribution opportunities](https://github.com/affaan-m/ECC/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
-### [gary23w/f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers)
+### [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)
 
-f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
 
-- **Why it surfaced** — matches python, created within 30 days, +231 stars since 2026-12-10.
-- **Community** — 5,374 stars · 490 forks.
+- **Why it surfaced** — matches python, created within 30 days, +431 stars since 2026-12-11.
+- **Community** — 3,526 stars · 798 forks.
 - **Language and license** — Python · MIT.
-- **Activity** — created 2026-11-26 · last push 2026-12-10.
-- **Explore** — [README](https://github.com/gary23w/f-ck_data_brokers#readme) · [Releases](https://github.com/gary23w/f-ck_data_brokers/releases) · [Contribution opportunities](https://github.com/gary23w/f-ck_data_brokers/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+- **Activity** — created 2026-12-09 · last push 2026-12-10.
+- **Explore** — [README](https://github.com/51bodila/quant-trading-math#readme) · [Releases](https://github.com/51bodila/quant-trading-math/releases) · [Contribution opportunities](https://github.com/51bodila/quant-trading-math/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
-- **Why it surfaced** — matches developer-tools, +679 stars since 2026-12-10.
-- **Community** — 208,680 stars · 12,120 forks.
+- **Why it surfaced** — matches developer-tools, +974 stars since 2026-12-11.
+- **Community** — 209,654 stars · 12,256 forks.
 - **Language and license** — JavaScript · MIT.
-- **Activity** — created 2026-06-12 · last push 2026-12-11.
+- **Activity** — created 2026-06-12 · last push 2026-12-12.
 - **Explore** — [README](https://github.com/DietrichGebert/ponytail#readme) · [Releases](https://github.com/DietrichGebert/ponytail/releases) · [Contribution opportunities](https://github.com/DietrichGebert/ponytail/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
 
 Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.
 
-- **Why it surfaced** — matches developer-tools, python, created within 30 days, +64 stars since 2026-12-10.
-- **Community** — 7,233 stars · 569 forks.
+- **Why it surfaced** — matches developer-tools, python, created within 30 days, +61 stars since 2026-12-11.
+- **Community** — 7,294 stars · 573 forks.
 - **Language and license** — Rust · Apache-2.0.
-- **Activity** — created 2026-11-21 · last push 2026-12-09.
+- **Activity** — created 2026-11-21 · last push 2026-12-12.
 - **Explore** — [README](https://github.com/EL4CTEO/fast-anything#readme) · [Releases](https://github.com/EL4CTEO/fast-anything/releases) · [Contribution opportunities](https://github.com/EL4CTEO/fast-anything/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
-### [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+### [vinta/awesome-python](https://github.com/vinta/awesome-python)
 
-Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
+The definitive list that answers "I want to do X in Python, which tool should I use?"
 
-- **Why it surfaced** — matches developer-tools, +446 stars since 2026-12-10.
-- **Community** — 159,623 stars · 15,380 forks.
-- **Language and license** — Python · Apache-2.0.
-- **Activity** — created 2026-04-03 · last push 2026-12-09.
-- **Explore** — [README](https://github.com/Graphify-Labs/graphify#readme) · [Releases](https://github.com/Graphify-Labs/graphify/releases) · [Contribution opportunities](https://github.com/Graphify-Labs/graphify/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+- **Why it surfaced** — matches python, +233 stars since 2026-12-11.
+- **Community** — 339,536 stars · 29,214 forks.
+- **Language and license** — Python · Review the repository license.
+- **Activity** — created 2014-06-27 · last push 2026-12-10.
+- **Explore** — [README](https://github.com/vinta/awesome-python#readme) · [Releases](https://github.com/vinta/awesome-python/releases) · [Contribution opportunities](https://github.com/vinta/awesome-python/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 
 ## Watchlist
 
 ### [astral-sh/ruff](https://github.com/astral-sh/ruff)
 
-- Release [0.17.7](https://github.com/astral-sh/ruff/releases/tag/0.17.7) · 2026-12-10
-  - **Release Notes** — Released on 2026-12-10.
-  - **Preview features** — Support PEP 723 inline script configuration (\#29768, \#30607, \#30835, \#30836, \#30584, \#30615, \#30609)
-  - **Preview features** — \[pedantic\] Implement empty-percent-format-cell (\#31156)
-  - **Preview features** — \[pycodestyle\] Use the indent-width setting in E111 and E114 (\#28305)
-  - **Bug fixes** — Escape diagnostic messages and paths in GitHub Actions and Azure Pipelines output (\#30831)
-- [11 new commits](https://github.com/astral-sh/ruff/compare/2caa5f2bb33261f007fa8844fbab96961654c831...cc7541cd3743cf7bf3a89ab3154a876d22b3d754) on **main**.
-- [`a1c9605`](https://github.com/astral-sh/ruff/commit/a1c960559189ba03636407f4f36a991e480a1737) \[ty\] Respect \`diagnosticMode\` when publishing configuration diagnostics at startup (\#31685)
-- [`4d34ce4`](https://github.com/astral-sh/ruff/commit/4d34ce45da25a9b4a740f5453f7d0dc26161e235) \[ty\] Skip redundant type normalization during cycle recovery (\#31719)
-- [`75668c7`](https://github.com/astral-sh/ruff/commit/75668c7c41891fc43e0e041fae96b5f5513fe974) \[ty\] Check more collection arguments in Pydantic lax mode (\#31715)
-- [`5ead3e6`](https://github.com/astral-sh/ruff/commit/5ead3e6289002019d594afe7e379c823b544c835) \[ty\] Infer return types for async functions (\#31718)
-- [`4157836`](https://github.com/astral-sh/ruff/commit/4157836d5763e54bd9b187874d436a37b0f081d8) Reuse the Ruff playground workspace across Python edits (\#31722)
-- File changes returned by GitHub — 12 added, 137 modified.
-- Added files: crates/toml\_wasm/Cargo.toml, crates/toml\_wasm/src/completion.rs, crates/toml\_wasm/src/lib.rs, crates/ty\_python\_semantic/src/types/cycle\_marker.rs, crates/ty\_vendored/typeshed\_patches/0011-revert-generic-datetime.patch, plus 7 more shown by GitHub.
+- [21 new commits](https://github.com/astral-sh/ruff/compare/cc7541cd3743cf7bf3a89ab3154a876d22b3d754...91da9cefa4ea5c9582a03ee75846139db9425e34) on **main**.
+- [`fb2ae97`](https://github.com/astral-sh/ruff/commit/fb2ae9781c1c9d9643748c34512f0ccd09b656b2) \[ty\] Preserve positional types when unpacking aliased tuple unions (\#31733)
+- [`f983ef1`](https://github.com/astral-sh/ruff/commit/f983ef1aee4d7afc4b86dbdec049bf32b6dba8f6) Share pattern capture lookup across binding and naming checks (\#31749)
+- [`68579f2`](https://github.com/astral-sh/ruff/commit/68579f262f547bab345090be5fb40b5c26ebc3b9) Use parser tokens to place comments around a mapping capture (\#31750)
+- [`0b93f1c`](https://github.com/astral-sh/ruff/commit/0b93f1c7e4ee0e4be7fc719819ae6f92760d7a33) \[ty\] Fix signature help before a newline or comment (\#31618)
+- [`55d4485`](https://github.com/astral-sh/ruff/commit/55d448568dc9048b52bff3909ac0920e1e170916) \[ty\] Warm uv's interpreter cache before measuring \`simple\_script\` (\#31762)
+- File changes returned by GitHub — 3 added, 69 modified, 1 removed, 2 renamed.
+- Added files: crates/ruff\_linter/resources/mdtest/flake8-comprehensions/unnecessary-comprehension-in-reduction.md, crates/ruff\_linter/src/rules/flake8\_comprehensions/rules/unnecessary\_comprehension\_in\_any\_or\_all.rs, crates/ruff\_linter/src/rules/flake8\_comprehensions/rules/unnecessary\_comprehension\_in\_reduction.rs.
 
 ### [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
 
@@ -111,7 +105,7 @@ Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab
 
 ## About this check
 
-Checked on 2026-12-11 in UTC with 2 discovery topics and 2 watched repositories.
+Checked on 2026-12-12 in UTC with 2 discovery topics and 2 watched repositories.
 
 Discovery samples up to 30 results per query from repositories pushed within 14 days. Emerging projects were created within 30 days and have at least 5 stars. The established-project search starts at 25 stars. Ranking uses topic matches, stars, forks, recent creation, and observed star growth, then alternates between both groups.
 
