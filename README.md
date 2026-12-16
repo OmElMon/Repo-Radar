@@ -8,18 +8,18 @@
 
 f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-- **Why it surfaced** — matches python, created within 30 days, +1,293 stars since 2026-12-15.
-- **Community** — 9,567 stars · 720 forks.
+- **Why it surfaced** — matches python, created within 30 days, +1,825 stars since 2026-12-15.
+- **Community** — 10,099 stars · 747 forks.
 - **Language and license** — Python · MIT.
-- **Activity** — created 2026-11-26 · last push 2026-12-15.
+- **Activity** — created 2026-11-26 · last push 2026-12-16.
 - **Explore** — [README](https://github.com/gary23w/f-ck_data_brokers#readme) · [Releases](https://github.com/gary23w/f-ck_data_brokers/releases) · [Contribution opportunities](https://github.com/gary23w/f-ck_data_brokers/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [morluto/rea](https://github.com/morluto/rea)
 
 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 
-- **Why it surfaced** — matches python, +879 stars since 2026-12-15.
-- **Community** — 500,918 stars · 120,100 forks.
+- **Why it surfaced** — matches python, +1,700 stars since 2026-12-15.
+- **Community** — 501,739 stars · 120,240 forks.
 - **Language and license** — TypeScript · MIT.
 - **Activity** — created 2026-04-14 · last push 2026-12-16.
 - **Explore** — [README](https://github.com/morluto/rea#readme) · [Releases](https://github.com/morluto/rea/releases) · [Contribution opportunities](https://github.com/morluto/rea/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
@@ -28,8 +28,8 @@ Reverse engineer anything, Reimagine everything. RE anything from app behavior d
 
 Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C\#, Kotlin, PowerShell and Swift.
 
-- **Why it surfaced** — matches python, created within 30 days, +117 stars since 2026-12-15.
-- **Community** — 16,956 stars · 1,437 forks.
+- **Why it surfaced** — matches python, created within 30 days, +261 stars since 2026-12-15.
+- **Community** — 17,100 stars · 1,445 forks.
 - **Language and license** — Rust · MIT.
 - **Activity** — created 2026-11-16 · last push 2026-12-16.
 - **Explore** — [README](https://github.com/erkamyaman/rust-anything#readme) · [Releases](https://github.com/erkamyaman/rust-anything/releases) · [Contribution opportunities](https://github.com/erkamyaman/rust-anything/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
@@ -38,8 +38,8 @@ Rewrite your app in Rust, piece by piece, checked against the original at every 
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
-- **Why it surfaced** — matches developer-tools, +505 stars since 2026-12-15.
-- **Community** — 323,633 stars · 47,329 forks.
+- **Why it surfaced** — matches developer-tools, +786 stars since 2026-12-15.
+- **Community** — 323,914 stars · 47,376 forks.
 - **Language and license** — JavaScript · MIT.
 - **Activity** — created 2026-01-18 · last push 2026-12-16.
 - **Explore** — [README](https://github.com/affaan-m/ECC#readme) · [Releases](https://github.com/affaan-m/ECC/releases) · [Contribution opportunities](https://github.com/affaan-m/ECC/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
@@ -48,8 +48,8 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 
-- **Why it surfaced** — matches python, created within 30 days, +206 stars since 2026-12-15.
-- **Community** — 7,043 stars · 729 forks.
+- **Why it surfaced** — matches python, created within 30 days, +318 stars since 2026-12-15.
+- **Community** — 7,155 stars · 740 forks.
 - **Language and license** — Python · MIT.
 - **Activity** — created 2026-12-10 · last push 2026-12-14.
 - **Explore** — [README](https://github.com/51bodila/all-uncensored-ai#readme) · [Releases](https://github.com/51bodila/all-uncensored-ai/releases) · [Contribution opportunities](https://github.com/51bodila/all-uncensored-ai/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
@@ -58,8 +58,8 @@ Your own uncensored AI on your computer or phone. One command checks your device
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
-- **Why it surfaced** — matches developer-tools, +634 stars since 2026-12-15.
-- **Community** — 214,132 stars · 12,717 forks.
+- **Why it surfaced** — matches developer-tools, +1,164 stars since 2026-12-15.
+- **Community** — 214,662 stars · 12,759 forks.
 - **Language and license** — JavaScript · MIT.
 - **Activity** — created 2026-06-12 · last push 2026-12-14.
 - **Explore** — [README](https://github.com/DietrichGebert/ponytail#readme) · [Releases](https://github.com/DietrichGebert/ponytail/releases) · [Contribution opportunities](https://github.com/DietrichGebert/ponytail/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
@@ -68,34 +68,35 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 
 Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
 
-- **Why it surfaced** — matches developer-tools, python, created within 30 days, +36 stars since 2026-12-15.
-- **Community** — 7,647 stars · 604 forks.
+- **Why it surfaced** — matches developer-tools, python, created within 30 days, +67 stars since 2026-12-15.
+- **Community** — 7,678 stars · 606 forks.
 - **Language and license** — Rust · Apache-2.0.
 - **Activity** — created 2026-11-21 · last push 2026-12-13.
 - **Explore** — [README](https://github.com/EL4CTEO/fast-anything#readme) · [Releases](https://github.com/EL4CTEO/fast-anything/releases) · [Contribution opportunities](https://github.com/EL4CTEO/fast-anything/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
-### [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
+### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
-Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.
+Give your AI agent eyes to see the entire internet. Read \& search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
-- **Why it surfaced** — matches python, +525 stars since 2026-12-15.
-- **Community** — 88,782 stars · 12,141 forks.
-- **Language and license** — Python · AGPL-3.0.
-- **Activity** — created 2026-03-29 · last push 2026-12-16.
-- **Explore** — [README](https://github.com/OpenMontageInc/OpenMontage#readme) · [Releases](https://github.com/OpenMontageInc/OpenMontage/releases) · [Contribution opportunities](https://github.com/OpenMontageInc/OpenMontage/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+- **Why it surfaced** — matches python, +899 stars since 2026-12-15.
+- **Community** — 121,372 stars · 11,008 forks.
+- **Language and license** — Python · MIT.
+- **Activity** — created 2026-02-24 · last push 2026-12-12.
+- **Explore** — [README](https://github.com/Panniantong/Agent-Reach#readme) · [Releases](https://github.com/Panniantong/Agent-Reach/releases) · [Contribution opportunities](https://github.com/Panniantong/Agent-Reach/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 
 ## Watchlist
 
 ### [astral-sh/ruff](https://github.com/astral-sh/ruff)
 
-- [64 new commits](https://github.com/astral-sh/ruff/compare/4a3be69b882de7441738c0556a4d9ab6d9f2f978...3c1e3f6e66665a5416c2f4b77088fdcd6cd9e648) on **main**.
-- [`619667a`](https://github.com/astral-sh/ruff/commit/619667ab9793de310a1ae69657da88d07d3f8599) \[ty\] Migrate version-specific syntax error tests to inline snapshots (\#31850)
-- [`2fb96fa`](https://github.com/astral-sh/ruff/commit/2fb96fa8dc20765fa367436f0b24fcda3258a28b) \[ty\] Migrate \`async with\` tests to inline snapshots (\#31851)
-- [`047d13f`](https://github.com/astral-sh/ruff/commit/047d13f1b7552dd52ab7749e872c9c056e81e085) \[ty\] Migrate missing argument tests for \`ParamSpec\` to inline snapshots (\#31852)
-- [`2d53393`](https://github.com/astral-sh/ruff/commit/2d53393de81851aeef4f82eebdf67aba0d165dd3) \[ty\] Migrate \`unresolved-reference\` tests to inline snapshots (\#31853)
-- [`d6ab500`](https://github.com/astral-sh/ruff/commit/d6ab500422e599d200b3502c752d1ccf86456a13) \[ty\] Migrate attribute access tests for special forms to inline snapshots (\#31854)
-- File changes returned by GitHub — 122 modified, 177 removed, 1 renamed.
+- [43 new commits](https://github.com/astral-sh/ruff/compare/3c1e3f6e66665a5416c2f4b77088fdcd6cd9e648...37cfba4bb5fb0b5ed36b785885e161889a6ac525) on **main**.
+- [`456386c`](https://github.com/astral-sh/ruff/commit/456386cf8749d47573f80454f10aadf33c768431) Update Rust crate zip to v9.6.0 (\#31931)
+- [`c5fca52`](https://github.com/astral-sh/ruff/commit/c5fca52d5d9f9db893ddbc31841d4a11443c1573) Update Rust crate syn to v3.0.10 (\#31927)
+- [`cd3bd24`](https://github.com/astral-sh/ruff/commit/cd3bd24d5933f275020129bb849380efb43f2242) Update Rust crate rand to v0.10.4 (\#31926)
+- [`69bbd61`](https://github.com/astral-sh/ruff/commit/69bbd618cd54d1432a26d35138ee4e95ec4dcb06) Update Rust crate arc-swap to v1.9.5 (\#31925)
+- [`d03c583`](https://github.com/astral-sh/ruff/commit/d03c5838c01320b39a51ba2e8472f1b25c4c4b27) Update dependency go to v1.27.4 (\#31922)
+- File changes returned by GitHub — 2 added, 181 modified.
+- Added files: crates/ruff\_python\_ast\_integration\_tests/tests/snapshots/visitor\_\_class\_pattern\_with\_misplaced\_positional\_pattern.snap, crates/ty\_python\_semantic/resources/mdtest/non\_exhaustive\_match.md.
 
 ### [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
 
