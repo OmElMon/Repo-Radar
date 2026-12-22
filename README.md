@@ -1,87 +1,87 @@
 [Digest archive](archive/) · [Project README](https://github.com/OmElMon/Repo-Radar)
 
-# Repo Radar · 2026-12-21
+# Repo Radar · 2026-12-22
 
 ## Discover
 
-### [stencil-hq/tern](https://github.com/stencil-hq/tern)
+### [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
 
-⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.
 
-- **Why it surfaced** — matches developer-tools, created within 30 days, +1,171 stars since 2026-12-20.
-- **Community** — 2,497 stars · 217 forks.
-- **Language and license** — Rust · MIT.
-- **Activity** — created 2026-12-08 · last push 2026-12-21.
-- **Explore** — [README](https://github.com/stencil-hq/tern#readme) · [Releases](https://github.com/stencil-hq/tern/releases) · [Contribution opportunities](https://github.com/stencil-hq/tern/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+- **Why it surfaced** — matches python, created within 30 days, +382 stars since 2026-12-21.
+- **Community** — 3,057 stars · 490 forks.
+- **Language and license** — Python · Apache-2.0.
+- **Activity** — created 2026-11-28 · last push 2026-12-22.
+- **Explore** — [README](https://github.com/codeWithNitish01/OpenUltron#readme) · [Releases](https://github.com/codeWithNitish01/OpenUltron/releases) · [Contribution opportunities](https://github.com/codeWithNitish01/OpenUltron/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [morluto/rea](https://github.com/morluto/rea)
 
 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 
-- **Why it surfaced** — matches python, +1,225 stars since 2026-12-20.
-- **Community** — 506,719 stars · 120,906 forks.
+- **Why it surfaced** — matches python, +1,044 stars since 2026-12-21.
+- **Community** — 507,763 stars · 121,049 forks.
 - **Language and license** — TypeScript · MIT.
-- **Activity** — created 2026-04-14 · last push 2026-12-21.
+- **Activity** — created 2026-04-14 · last push 2026-12-22.
 - **Explore** — [README](https://github.com/morluto/rea#readme) · [Releases](https://github.com/morluto/rea/releases) · [Contribution opportunities](https://github.com/morluto/rea/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [gary23w/f-ck\_data\_brokers](https://github.com/gary23w/f-ck_data_brokers)
 
 f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-- **Why it surfaced** — matches python, created within 30 days, +234 stars since 2026-12-20.
-- **Community** — 11,212 stars · 818 forks.
+- **Why it surfaced** — matches python, created within 30 days, +146 stars since 2026-12-21.
+- **Community** — 11,358 stars · 823 forks.
 - **Language and license** — Python · MIT.
-- **Activity** — created 2026-11-26 · last push 2026-12-21.
+- **Activity** — created 2026-11-26 · last push 2026-12-22.
 - **Explore** — [README](https://github.com/gary23w/f-ck_data_brokers#readme) · [Releases](https://github.com/gary23w/f-ck_data_brokers/releases) · [Contribution opportunities](https://github.com/gary23w/f-ck_data_brokers/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
-- **Why it surfaced** — matches developer-tools, +618 stars since 2026-12-20.
-- **Community** — 326,252 stars · 47,648 forks.
+- **Why it surfaced** — matches developer-tools, +501 stars since 2026-12-21.
+- **Community** — 326,753 stars · 47,687 forks.
 - **Language and license** — JavaScript · MIT.
-- **Activity** — created 2026-01-18 · last push 2026-12-21.
+- **Activity** — created 2026-01-18 · last push 2026-12-22.
 - **Explore** — [README](https://github.com/affaan-m/ECC#readme) · [Releases](https://github.com/affaan-m/ECC/releases) · [Contribution opportunities](https://github.com/affaan-m/ECC/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
-### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
+### [stencil-hq/tern](https://github.com/stencil-hq/tern)
 
-Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
+⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
-- **Why it surfaced** — matches developer-tools, python, created within 30 days, +100 stars since 2026-12-20.
-- **Community** — 8,136 stars · 650 forks.
-- **Language and license** — Rust · Apache-2.0.
-- **Activity** — created 2026-11-21 · last push 2026-12-21.
-- **Explore** — [README](https://github.com/EL4CTEO/fast-anything#readme) · [Releases](https://github.com/EL4CTEO/fast-anything/releases) · [Contribution opportunities](https://github.com/EL4CTEO/fast-anything/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+- **Why it surfaced** — matches developer-tools, created within 30 days, +341 stars since 2026-12-21.
+- **Community** — 2,838 stars · 263 forks.
+- **Language and license** — Rust · MIT.
+- **Activity** — created 2026-12-08 · last push 2026-12-22.
+- **Explore** — [README](https://github.com/stencil-hq/tern#readme) · [Releases](https://github.com/stencil-hq/tern/releases) · [Contribution opportunities](https://github.com/stencil-hq/tern/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
-- **Why it surfaced** — matches developer-tools, +661 stars since 2026-12-20.
-- **Community** — 217,753 stars · 12,843 forks.
+- **Why it surfaced** — matches developer-tools, +509 stars since 2026-12-21.
+- **Community** — 218,262 stars · 12,889 forks.
 - **Language and license** — JavaScript · MIT.
 - **Activity** — created 2026-06-12 · last push 2026-12-14.
 - **Explore** — [README](https://github.com/DietrichGebert/ponytail#readme) · [Releases](https://github.com/DietrichGebert/ponytail/releases) · [Contribution opportunities](https://github.com/DietrichGebert/ponytail/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
-### [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
+### [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
 
-Your own voice AI assistant ("Ultron") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.
+Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 
-- **Why it surfaced** — matches python, created within 30 days, +428 stars since 2026-12-20.
-- **Community** — 2,675 stars · 414 forks.
-- **Language and license** — Python · Apache-2.0.
-- **Activity** — created 2026-11-28 · last push 2026-12-21.
-- **Explore** — [README](https://github.com/codeWithNitish01/OpenUltron#readme) · [Releases](https://github.com/codeWithNitish01/OpenUltron/releases) · [Contribution opportunities](https://github.com/codeWithNitish01/OpenUltron/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
+- **Why it surfaced** — matches python, created within 30 days, +69 stars since 2026-12-21.
+- **Community** — 8,414 stars · 926 forks.
+- **Language and license** — Python · MIT.
+- **Activity** — created 2026-12-10 · last push 2026-12-21.
+- **Explore** — [README](https://github.com/51bodila/all-uncensored-ai#readme) · [Releases](https://github.com/51bodila/all-uncensored-ai/releases) · [Contribution opportunities](https://github.com/51bodila/all-uncensored-ai/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 ### [vinta/awesome-python](https://github.com/vinta/awesome-python)
 
 The definitive list that answers "I want to do X in Python, which tool should I use?"
 
-- **Why it surfaced** — matches python, +267 stars since 2026-12-20.
-- **Community** — 341,554 stars · 29,269 forks.
+- **Why it surfaced** — matches python, +234 stars since 2026-12-21.
+- **Community** — 341,788 stars · 29,289 forks.
 - **Language and license** — Python · Review the repository license.
-- **Activity** — created 2014-06-27 · last push 2026-12-20.
+- **Activity** — created 2014-06-27 · last push 2026-12-22.
 - **Explore** — [README](https://github.com/vinta/awesome-python#readme) · [Releases](https://github.com/vinta/awesome-python/releases) · [Contribution opportunities](https://github.com/vinta/awesome-python/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22).
 
 
@@ -89,14 +89,13 @@ The definitive list that answers "I want to do X in Python, which tool should I 
 
 ### [astral-sh/ruff](https://github.com/astral-sh/ruff)
 
-- [45 new commits](https://github.com/astral-sh/ruff/compare/01397a117be1973821743ecb44715606de277111...c63a84af15b5901705231ca667810e73062e3fa7) on **main**.
-- [`0193141`](https://github.com/astral-sh/ruff/commit/0193141f26c60d22f1621fa813547fbb90f71f2c) \[ty\] Share the lookup for explicit positional receiver annotations (\#32126)
-- [`fa2a612`](https://github.com/astral-sh/ruff/commit/fa2a6127d32e28b7a3ce6a8e7ed269385ba91c5c) \[ty\] Speedup test execution by compiling test crates in parallel (\#32130)
-- [`13beffa`](https://github.com/astral-sh/ruff/commit/13beffa1b01ca94b9a4be791215f68afd47306cb) Build fuzz targets in debug mode in CI (\#32133)
-- [`eb6ba93`](https://github.com/astral-sh/ruff/commit/eb6ba9386cdd619d79e77dc79f9209951af1fa7f) Skip fat LTO for ruff\_annotate\_snippets snapshot tests (\#32134)
-- [`0d37330`](https://github.com/astral-sh/ruff/commit/0d37330804ac3df9ab589246b4952bc9eb58202c) \[ty\] Add files created in a change batch after removing deleted paths (\#32074)
-- File changes returned by GitHub — 67 added, 113 modified, 64 removed, 56 renamed.
-- Added files: crates/ruff\_linter/resources/mdtest/flake8-async/subprocesses.md, crates/ruff\_linter/resources/mdtest/flake8-bugbear/constant-attribute-names.md, crates/ruff\_linter/resources/mdtest/flake8-bugbear/mutable-parameter-default-whitespace.md, crates/ruff\_linter/resources/mdtest/flake8-fixme/task-comments.md, crates/ruff\_linter/resources/mdtest/flake8-type-checking/imports-in-nested-annotations.md, plus 62 more shown by GitHub.
+- [21 new commits](https://github.com/astral-sh/ruff/compare/c63a84af15b5901705231ca667810e73062e3fa7...3c69e56f0b85d43579a2737c0bf00c62d9f86a3d) on **main**.
+- [`1ce7677`](https://github.com/astral-sh/ruff/commit/1ce767771b8ce269b894b4899ca69ec02ea58cfb) \[ty\] Go to definition on a submodule accessed as a package attribute (\#31713)
+- [`0666b5a`](https://github.com/astral-sh/ruff/commit/0666b5abb74f237147f14530c39b34eaf33bc1b5) \[ty\] Avoid adding parentheses to existing calls (\#31789)
+- [`f2fc26c`](https://github.com/astral-sh/ruff/commit/f2fc26c66317289f018427f199fd422e12e59df7) \[pyupgrade\] Parenthesize UP032 args that would misparse in an f-string (\#25487)
+- [`d5bf76f`](https://github.com/astral-sh/ruff/commit/d5bf76fade9ab340d3041e90fcb74c424f468246) \[ty\] Preserve ParamSpec callable intersections in return inference (\#29623)
+- [`8ac7e13`](https://github.com/astral-sh/ruff/commit/8ac7e134add44c81dde21858d3415c63ed3d9e07) Add \`cargo test-semantic\` and \`cargo test-linter\` aliases (\#32192)
+- File changes returned by GitHub — 222 modified, 3 removed, 3 renamed.
 
 ### [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
 
@@ -105,7 +104,7 @@ The definitive list that answers "I want to do X in Python, which tool should I 
 
 ## About this check
 
-Checked on 2026-12-21 in UTC with 2 discovery topics and 2 watched repositories.
+Checked on 2026-12-22 in UTC with 2 discovery topics and 2 watched repositories.
 
 Discovery samples up to 30 results per query from repositories pushed within 14 days. Emerging projects were created within 30 days and have at least 5 stars. The established-project search starts at 25 stars. Ranking uses topic matches, stars, forks, recent creation, and observed star growth, then alternates between both groups.
 
